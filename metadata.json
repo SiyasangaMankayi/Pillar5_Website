@@ -1,0 +1,8 @@
+{
+  "name": "Pillar 5 Group Enterprise",
+  "description": "Premium futuristic enterprise website for Pillar 5 Group focusing on economic growth and business innovation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
